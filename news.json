@@ -1,0 +1,20 @@
+[
+  {
+    "time": "2025-08-06 16:30:00",
+    "currency": "USD",
+    "impact": "high",
+    "event": "Non-Farm Payrolls"
+  },
+  {
+    "time": "2025-08-07 18:00:00",
+    "currency": "USD",
+    "impact": "high",
+    "event": "Fed Interest Rate Decision"
+  },
+  {
+    "time": "2025-08-09 20:00:00",
+    "currency": "USD",
+    "impact": "high",
+    "event": "CPI Report"
+  }
+]
